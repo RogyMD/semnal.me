@@ -17,8 +17,9 @@ Semnal is made by AI Garden Ltd, my one-person company. AI Garden Ltd is respons
 - If you choose people to alert and have Semnal Pro, an alarm goes to them through a server I run on Google Firebase. It carries your display name, your message and, only if the signal has **Insert location** on, where you are. If the signal has **Attach video** or **Attach audio** on, it also carries your recordings. Test alarms go this way without Pro too, but without recordings. The server deletes alarms and recordings after 7 days.
 - An SMS goes from your own iPhone, through Messages, and never passes through my server.
 - **Remove All Data** in Settings deletes your account and everything about it on the server and on your iPhone at once. An account nobody uses for a year is deleted the same way.
-- If you buy Semnal Pro or leave a tip, Apple takes the payment. RevenueCat keeps a record of the purchase for me under an anonymous ID, and for Pro my server keeps Apple's proof of purchase. Neither has your name or email address.
-- Semnal has no ads, no ad tracking, no crash-reporting tools, and no analytics tools other than RevenueCat's purchase records. I don't sell your data.
+- If you buy Semnal Pro or leave a tip, Apple takes the payment. RevenueCat keeps a record of the purchase for me, and for Pro my server keeps Apple's proof of purchase. Neither has your name or email address.
+- Even if you never buy anything, the app sends RevenueCat a random ID, an ID that Apple gives the app for your device, and a few details such as your iPhone model and language. See "Purchases".
+- Semnal has no ads, no ad tracking, no crash-reporting tools, and no analytics tools other than RevenueCat. I don't sell your data.
 
 ## What stays on your iPhone
 
@@ -65,7 +66,13 @@ Your iPhone puts your phone number into the code by itself, and never sends it t
 Semnal Pro and the tips in the Tip Jar are bought through Apple.
 
 - **Apple** takes the payment under its own [privacy policy](https://www.apple.com/legal/privacy/). I don't get your card details, and the purchase reaches me without your name or email address.
-- **RevenueCat** keeps purchase records for me: which product, the dates and the transaction IDs. They're stored under a random ID that RevenueCat makes for each install of the app, even if you never buy anything. It isn't your Semnal account ID, and the app gives RevenueCat no name, email address or phone number. I don't use RevenueCat for ads or to find out which ad brought you here. See [RevenueCat's privacy policy](https://www.revenuecat.com/privacy).
+- **RevenueCat** keeps purchase records for me: which product, the dates and the transaction IDs. Its software is part of the app and starts when you open Semnal, so it also gets these, even if you never buy anything:
+  - a random ID that RevenueCat makes for each install of the app;
+  - the ID that Apple gives the app for your device. My server stores your push token under the same ID, so RevenueCat's records and your Semnal account could be matched through it;
+  - your iPhone model, the iOS version and the app's version;
+  - your preferred languages and your App Store country.
+
+  The app gives RevenueCat no name, email address or phone number. I don't use RevenueCat for ads or to find out which ad brought you here. [RevenueCat's privacy policy](https://www.revenuecat.com/privacy) says how it handles what it gets.
 - **My server** checks whether you have Pro. When you start an alarm that uses the server, your iPhone sends it the latest Semnal Pro transaction, signed by Apple: the product, the dates and the transaction IDs, with the other purchase details Apple puts in it. Tips don't go to my server.
 
 ## Alerting people: what goes to my server
@@ -76,7 +83,7 @@ The server runs on Google Firebase, in Google's London region. Recordings are ke
 
 - Your anonymous account ID, and when it was last in use.
 - Your display name, once you set one.
-- A push token for each of your iPhones, so notifications can reach it, and whether critical alerts are allowed on that iPhone. It's stored under an ID that Apple gives the app for your device.
+- A push token for each of your iPhones, so notifications can reach it, and whether critical alerts are allowed on that iPhone. It's stored under an ID that Apple gives the app for your device, the same one RevenueCat gets.
 - The scrambled form of your account key.
 - Who alerts whom: for each link, both display names, when it was made and how (a QR code, or alerting someone back), whether alerts are switched on, off or paused, and whether one of you asked the other to alert them too.
 - If someone switches your alerts off and then removes you, a note that they had, so adding each other again keeps your alerts off for them.
@@ -133,7 +140,7 @@ Plain notifications with your display name also go out when you confirm you're s
 - **What's on the server,** as described above.
 - **Emails you send me.** When you tap a feedback link in Settings, Semnal opens an email to me. It adds the app's version and build at the bottom. You can read or delete that line before you send. I use your email only to reply, and I keep it only as long as I need to.
 - **Emails asking for the beta.** The Ask for the beta button on semnal.me only opens an email in your own mail app. If you send it, it reaches only my mailbox at beta@semnal.me; no form or mailing-list service sees it. I use it only to send you the beta link, and I delete it if you ask.
-- **Purchase records,** from RevenueCat, as described above.
+- **Purchase records,** from RevenueCat. "Purchases" above lists what the app sends it, also if you never buy anything.
 - **Apple's reports,** if you share them, as described above.
 
 Google and RevenueCat store data for me as described above. I don't share any of this with anyone else, and I don't sell it.
@@ -144,7 +151,7 @@ Google and RevenueCat store data for me as described above. I don't share any of
   - **On the server:** your account, display name, push tokens, account key record, storage count, test count, the Semnal Pro transaction, your alarms with their location, updates, delivery records and recordings, and every link, both the people you alert and the people who alert you. If the connection drops halfway, the server finishes the rest that night.
   - **On your iPhone:** your signals, settings, History and recordings, the recordings fetched from other people's alarms, and your account key. Your signals and settings go back to how they were when you first opened the app, and that fresh start also replaces the copy in your iCloud, so your other devices on the same iCloud account are reset too.
   - **Who is told:** the people who alert you get a notification that you left. The people you alert are not notified; you simply leave their list.
-  - **What stays:** videos you saved to Photos, and copies of your recordings that other people saved or shared. If you hid a recording in someone else's alarm, your display name stays on it until that alarm is deleted, at most 7 days after it started. Apple's and RevenueCat's records of your purchases stay too. So can the transaction ID of your Semnal Pro subscription on my server, no longer linked to the deleted account.
+  - **What stays:** videos you saved to Photos, and copies of your recordings that other people saved or shared. If you hid a recording in someone else's alarm, your display name stays on it until that alarm is deleted, at most 7 days after it started. Apple's records of your purchases stay too, and nothing the app sent to RevenueCat is deleted there. The transaction ID of your Semnal Pro subscription can also stay on my server, no longer linked to the deleted account.
   - **Your subscription isn't cancelled.** Cancel it on your iPhone in **Settings → your name → Subscriptions**.
 - **Remove a person** in **Settings → Push Notification**. The link is deleted, and that person can no longer see your alarms or recordings, old ones included.
 - **Alarms** are deleted from the server 7 days after they start, with their location, updates, delivery records and recordings.

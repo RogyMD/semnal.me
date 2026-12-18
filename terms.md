@@ -76,7 +76,7 @@ Semnal is free to use, and some features need Semnal Pro, a subscription.
 How the subscription works:
 
 - **Price.** In the US, Pro costs $2.99 a month or $19.99 a year. Prices may be different in other countries. The App Store shows yours before you buy.
-- **Free trial.** Both plans start with a 1-week free trial. If you don't cancel at least 24 hours before it ends, the paid subscription starts.
+- **Free trial.** Both plans start with a 1-week free trial if you haven't had a Semnal Pro trial before, on either plan. The App Store shows whether you get it before you buy. If you don't cancel at least 24 hours before it ends, the paid subscription starts. Without a trial, you pay when you buy.
 - **Payment and renewal.** Apple charges your Apple Account. The subscription renews by itself every month or every year until you cancel it.
 - **Cancelling.** Cancel at least 24 hours before the renewal date, on your iPhone in **Settings → your name → Subscriptions**. Removing the app or using **Remove All Data** doesn't cancel it.
 - **Refunds.** Apple handles them. Ask at [reportaproblem.apple.com](https://reportaproblem.apple.com).
