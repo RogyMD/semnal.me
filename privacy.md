@@ -18,7 +18,7 @@ Semnal is made by AI Garden Ltd, my one-person company. AI Garden Ltd is respons
 - An SMS goes from your own iPhone, through Messages, and never passes through my server.
 - **Remove All Data** in Settings deletes your account and everything about it on the server and on your iPhone at once. An account nobody uses for a year is deleted the same way.
 - If you buy Semnal Pro or leave a tip, Apple takes the payment. RevenueCat keeps a record of the purchase for me, and for Pro my server keeps Apple's proof of purchase. Neither has your name or email address.
-- Even if you never buy anything, the app sends RevenueCat a random ID, an ID that Apple gives the app for your device, and a few details such as your iPhone model and language. See "Purchases".
+- Even if you never buy anything, the app sends RevenueCat a random ID, an ID that Apple gives the app for your device, your iPhone model, the iOS and app versions, your preferred languages and your App Store country. See "Purchases".
 - Semnal has no ads, no ad tracking, no crash-reporting tools, and no analytics tools other than RevenueCat. I don't sell your data.
 
 ## What stays on your iPhone
@@ -66,7 +66,7 @@ Your iPhone puts your phone number into the code by itself, and never sends it t
 Semnal Pro and the tips in the Tip Jar are bought through Apple.
 
 - **Apple** takes the payment under its own [privacy policy](https://www.apple.com/legal/privacy/). I don't get your card details, and the purchase reaches me without your name or email address.
-- **RevenueCat** keeps purchase records for me: which product, the dates and the transaction IDs. Its software is part of the app and starts when you open Semnal, so it also gets these, even if you never buy anything:
+- **RevenueCat** keeps purchase records for me: which product, its price and currency, any free trial or offer, the dates and the transaction IDs. Its software is part of the app and starts when you open Semnal, so it also gets these, even if you never buy anything:
   - a random ID that RevenueCat makes for each install of the app;
   - the ID that Apple gives the app for your device. My server stores your push token under the same ID, so RevenueCat's records and your Semnal account could be matched through it;
   - your iPhone model, the iOS version and the app's version;
@@ -140,7 +140,7 @@ Plain notifications with your display name also go out when you confirm you're s
 - **What's on the server,** as described above.
 - **Emails you send me.** When you tap a feedback link in Settings, Semnal opens an email to me. It adds the app's version and build at the bottom. You can read or delete that line before you send. I use your email only to reply, and I keep it only as long as I need to.
 - **Emails asking for the beta.** The Ask for the beta button on semnal.me only opens an email in your own mail app. If you send it, it reaches only my mailbox at beta@semnal.me; no form or mailing-list service sees it. I use it only to send you the beta link, and I delete it if you ask.
-- **Purchase records,** from RevenueCat. "Purchases" above lists what the app sends it, also if you never buy anything.
+- **Purchase records,** from RevenueCat, as described under "Purchases". Even if you never buy anything, the app sends RevenueCat the random ID, the device ID from Apple, your iPhone model, the iOS and app versions, your preferred languages and your App Store country.
 - **Apple's reports,** if you share them, as described above.
 
 Google and RevenueCat store data for me as described above. I don't share any of this with anyone else, and I don't sell it.
