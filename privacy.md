@@ -77,7 +77,7 @@ Semnal Pro and the tips in the Tip Jar are bought through Apple.
 
 ## Alerting people: what goes to my server
 
-The server runs on Google Firebase, in Google's London region. Recordings are kept in Firebase Storage, in the same Firebase project. It's used only for telling people about an alarm and passing them its recordings. Google stores the data for me under the [Firebase privacy terms](https://firebase.google.com/support/privacy).
+The server runs on Google Firebase, in Google's London region. Recordings are kept in Firebase Storage, in the same Firebase project. It's used only for telling people about an alarm, passing them its recordings and checking whether you have Semnal Pro. Google stores the data for me under the [Firebase privacy terms](https://firebase.google.com/support/privacy).
 
 **What I keep until you delete it, or until your account has gone a year without use:**
 
