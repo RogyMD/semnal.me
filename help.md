@@ -325,4 +325,4 @@ Open **Settings → Languages & Permissions**. It takes you to iOS Settings, whe
 
 ## 14. Contact {#contact}
 
-Write to [beta@semnal.me](mailto:beta@semnal.me), or use **Settings → Report problem** in the app. I read these messages when I can. This is not an emergency line.
+Write to [contact@semnal.me](mailto:contact@semnal.me), or use **Settings → Report problem** in the app. I read these messages when I can. This is not an emergency line.
