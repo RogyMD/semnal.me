@@ -6,7 +6,7 @@ permalink: /terms
 
 # Semnal Terms
 
-**Last updated: 23 November 2026**
+**Last updated: 18 December 2026**
 
 Semnal is made by AI Garden Ltd, my one-person company. Where these terms say "I", "me" or "my", they mean AI Garden Ltd. These are the terms for using it. They're short on purpose. Apple's [standard licence for App Store apps](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies, and these terms add what is particular to Semnal. If you don't agree with them, please don't use the app. Questions go to [beta@semnal.me](mailto:beta@semnal.me).
 
@@ -21,6 +21,7 @@ Semnal is made by AI Garden Ltd, my one-person company. Where these terms say "I
 Semnal tells the people you chose by push notification and, for a signal with SMS on, by SMS. I can't promise that an alert arrives, or arrives in time. Among other things, an alert can fail when:
 
 - your iPhone or theirs has no internet connection. Nobody is told by notification until the connection is back;
+- you don't have Semnal Pro, or it has ended. A real alarm then sends no push notifications and uses SMS instead (see "Semnal Pro");
 - their notifications are off, or they've switched your alerts off;
 - their iPhone is silenced. Alerts are time-sensitive notifications: they come through a Focus but don't sound on a silenced phone, unless Apple allows Semnal critical alerts and they've switched them on;
 - an SMS isn't sent: Messages opens with the text, and it goes only when you press Send, or when Critical SMS sends it by itself where iOS allows that. An SMS also needs your phone network;
@@ -63,9 +64,27 @@ Don't use Semnal to frighten or harass anyone, to send false alarms, or to follo
 
 The [Semnal Privacy Policy](/privacy) says what leaves your iPhone and how to delete it. The server keeps alarms and their recordings for 7 days, and each account has 500 MB for recordings. **Remove All Data** in Settings deletes your account at once, and an account not used for a year is deleted with everything on the server; either way, the people you alert and who alert you are no longer linked to you.
 
-## Price
+## Semnal Pro
 
-Semnal is free and has no purchases. If that changes, I'll update these terms first.
+Semnal is free to use, and some features need Semnal Pro, a subscription.
+
+- **What needs Pro:** sending push notifications to your people, sending recordings to the server, and Guard.
+- **What stays free:** receiving alarms, SMS, saving videos to Photos, and Fake call.
+- **Without Pro, a real alarm sends no push notifications and no recordings.** It falls back to SMS, so keep the numbers in **Settings → SMS** up to date.
+- **Test alarms are free,** up to 20 a day. Without Pro they arrive silently, with a fixed text. A test that arrives doesn't mean a real alarm will send notifications without Pro.
+
+How the subscription works:
+
+- **Price.** In the US, Pro costs $2.99 a month or $19.99 a year. Prices may be different in other countries. The App Store shows yours before you buy.
+- **Free trial.** Both plans start with a 1-week free trial if you haven't had a Semnal Pro trial before, on either plan. The App Store shows whether you get it before you buy. If you don't cancel at least 24 hours before it ends, the paid subscription starts. Without a trial, you pay when you buy.
+- **Payment and renewal.** Apple charges your Apple Account. The subscription renews by itself every month or every year until you cancel it.
+- **Cancelling.** Cancel at least 24 hours before the renewal date, on your iPhone in **Settings → your name → Subscriptions**. Removing the app or using **Remove All Data** doesn't cancel it.
+- **Refunds.** Apple handles them. Ask at [reportaproblem.apple.com](https://reportaproblem.apple.com).
+- **Your other devices.** One subscription covers up to 3 Semnal accounts. If Pro doesn't show on a device with the same Apple Account, open the Semnal Pro screen and tap **Restore Purchases**.
+
+## Tip Jar
+
+The Tip Jar in Settings has five tips. A tip is a voluntary, one-time payment through Apple. It unlocks nothing, and it can't be refunded except by Apple.
 
 ## No guarantee
 
