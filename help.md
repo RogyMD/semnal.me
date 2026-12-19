@@ -110,7 +110,7 @@ Your people get a push notification when you start a signal. They need an iPhone
 2. Point your iPhone's camera at the code and open the link.
 3. Semnal asks if you want to add them. Confirm.
 
-{% include shot.html src="qr" alt="The My QR code screen with a QR code and switches for push notifications and SMS." caption="The person who wants to be alerted shows their code. The code in this picture does not work." %}
+{% include shot.html src="qr" alt="The My QR code screen with a QR code and switches for push notifications and SMS." caption="The person who wants to be alerted shows their code. The code in this picture only opens semnal.me." %}
 
 A code works once, for 10 minutes. If it is too old, tap **Make a new code**. If they are not with you, they can tap **Send the link instead**.
 
