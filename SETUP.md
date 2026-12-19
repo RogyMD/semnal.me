@@ -59,8 +59,9 @@ and `https://semnal.me/terms`, so they must be live before the build goes to App
 
 ## 5. Mail for contact@semnal.me and beta@semnal.me
 
-Both addresses must exist. `contact@semnal.me` is the contact address in the privacy policy.
-`beta@semnal.me` gets the "Ask for the beta" emails and is the address in the footer and the terms.
+Both addresses must exist. `contact@semnal.me` is the contact address in the privacy policy, the
+help page and the footer. `beta@semnal.me` gets the "Ask for the beta" emails and is the address in
+the terms.
 
 1. Choose where mail for `contact@semnal.me` and `beta@semnal.me` goes: a mailbox, or a forward
    to an inbox you already read. Create both addresses there.
@@ -69,8 +70,8 @@ Both addresses must exist. `contact@semnal.me` is the contact address in the pri
 3. Send a test mail to `contact@semnal.me` and one to `beta@semnal.me` from another address and
    check both arrive. Reply from each and check the reply is delivered.
 4. **Do not launch** (do not tell App Store Connect or anyone the site is live) until step 3
-   works for both: the footer, the privacy policy, the terms and the "Ask for the beta" button
-   point people to these addresses.
+   works for both: the footer, the help page, the privacy policy, the terms and the "Ask for the
+   beta" button point people to these addresses.
 
 ## 6. Check
 
@@ -123,9 +124,9 @@ appears at `https://semnal.me/news/YYYY/MM/title` and in a "News" list on the ho
 | `assets/js/ring.js` | The home page's script: scroll progress, tap the ring to go on, Reduce Motion list |
 | `privacy.md`, `terms.md` | Served at `/privacy` and `/terms` |
 | `help.md` | Served at `/help`; its pictures are in `assets/help/`, placed with `_includes/shot.html` |
-| `_layouts/` | `default` (head with the feed link, footer with `beta@semnal.me`, Privacy, Terms and RSS), `page`, `post` |
+| `_layouts/` | `default` (head with the feed link, footer with `contact@semnal.me`, Help, Privacy, Terms and RSS), `page`, `post` |
 | `_posts/` | News posts; empty for now |
-| `assets/` | CSS and the ring icon |
+| `assets/` | CSS, the ring icon and the help page's screenshots |
 | `.well-known/apple-app-site-association` | Tells iOS that invite links (`/?code=...` or `/?phone=...`) open the Semnal app; every other page stays in the browser |
 | `Gemfile` | Only for a local preview; GitHub ignores it |
 
